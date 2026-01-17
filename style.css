@@ -1,0 +1,42 @@
+:root {
+  --safe: #00FF9C;
+  --warn: #FFC857;
+  --danger: #FF3864;
+  --accent: #00E5FF;
+  --bg: #0B0F14;
+}
+
+body {
+  background: radial-gradient(circle, #101820, var(--bg));
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: system-ui;
+}
+
+.card {
+  background: #0f141c;
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 40px var(--accent);
+}
+
+#db {
+  font-size: 48px;
+  margin: 20px 0;
+  transition: 0.3s;
+}
+
+input {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+canvas {
+  margin-top: 20px;
+}

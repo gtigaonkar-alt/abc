@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Noise Monitor</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="card">
+    <h1>🔊 Noise Monitor</h1>
+    <div id="db">0 dB</div>
+
+    <input type="range" id="slider" min="30" max="100" value="60">
+    <canvas id="wave"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
